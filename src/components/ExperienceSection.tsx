@@ -13,6 +13,20 @@ type Experience = {
 
 const experienceData: Experience[] = [
   {
+    title: 'Associate Functional Consultant',
+    company: 'Enterprise Analytics',
+    location: 'Colombo, Sri Lanka',
+    period: 'Nov 2026 - Present (Internship)',
+    description: [
+      'Working as an Associate Functional Consultant, I am responsible for understanding client requirements, configuring software solutions, and ensuring successful implementation of enterprise analytics tools.',
+      'Working with IFS Systems, within the R&D team, to enhance the functionality and performance of enterprise applications.',
+      'Collaborating with cross-functional teams to deliver high-quality solutions that meet client needs and expectations.',
+      
+    ],
+    technologies: ['IFS Applications', 'Enterprise Analytics', 'Business Process Management', 'Client Requirement Analysis', 'Software Configuration', 'Cross-functional Collaboration'],
+    companyWebsite: 'https://e-analytics.com/'
+  },
+  {
     title: 'Junior Cybersecurity Analyst',
     company: 'CryptoGen',
     location: 'Colombo, Sri Lanka',
@@ -28,7 +42,7 @@ const experienceData: Experience[] = [
     companyWebsite: 'https://www.crypto-gen.com/'
   },
   {
-    title: 'Vibe Coder)',
+    title: 'Solving Problems with Code',
     company: 'Me, myself and I',
     location: 'Anywhere & Everywhere',
     period: 'Continous',

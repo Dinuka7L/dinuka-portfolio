@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import TypewriterWithScramble from "./TypewriterWithScramble";
 import resumeIT  from "../assets/dinuka_liyanage_resume_IT.pdf";
 import resumeBusiness from "../assets/dinuka_liyanage_resume_Business.pdf";
-import myfromalpicture from "../assets/Photo-Dinuka Liyanage-Formal.jpg";
+import myfromalpicture from "../assets/Photo-Dinuka Liyanage-Formal.png";
 import { FlipWords } from "../ui/flip-words";
 import { MovingBorderImage } from "../ui/moving-border";
 import { CirclingGradientStroke } from "../ui/circling-gradient-stroke";

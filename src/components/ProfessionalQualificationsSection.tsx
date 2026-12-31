@@ -193,6 +193,22 @@ export const CloseIcon = () => {
 };
 const cards = [
   {
+    description: "IFS",
+    title: "IFS Finance - General Ledger",
+    src: "https://images.credly.com/size/680x680/images/3b4d1687-a499-4954-bfd8-448f8ea32660/blob",
+    ctaText: "Verify",
+    ctaLink: "https://www.credly.com/badges/e0bcb761-b234-492c-92b8-6d88565783d7",
+    content: () => {
+      return (
+        <p>
+          IFS Finance - General Ledger<br /> <br />
+          This certification validates the earner's ability to work with IFS Finance applications, specifically in the area of general ledger management.
+           <br /> <br />It covers topics like accounting principles, financial reporting, and integration with other IFS modules.  
+        </p>
+      );
+    },
+  },
+  {
     description: "Cisco",
     title: "CCNA: ENSA",
     src: "https://images.credly.com/size/680x680/images/0a6d331e-8abf-4272-a949-33f754569a76/CCNAENSA__1_.png",
